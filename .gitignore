@@ -1,0 +1,37 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sorties générées à l'exécution (vidéos annotées, captures, CSV, JSON)
+output/
+!output/.gitkeep
+
+# Données locales : base SQLite et photos des personnes enregistrées.
+# Ces fichiers contiennent des données personnelles réelles : ne jamais les versionner.
+data/*
+!data/.gitkeep
+
+# Construction de l'exécutable (PyInstaller)
+build/
+dist/
+# Fichiers de snapshot temporaires
+_snapshots/
+_*.py
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Excel macros
+*.xlsm
+*.xlsb

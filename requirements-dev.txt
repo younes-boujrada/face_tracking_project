@@ -1,0 +1,9 @@
+# Outils uniquement nécessaires pour tools/evaluate.py (graphiques), la
+# génération de la présentation et la construction de l'exécutable autonome.
+# L'application elle-même n'en a pas besoin.
+-r requirements.txt
+matplotlib>=3.7
+# Génération de la présentation PowerPoint (tools/generate_ppt.py) :
+python-pptx>=1.0
+# Construction de l'exécutable Windows / macOS / Linux (facultatif) :
+pyinstaller>=6.10
